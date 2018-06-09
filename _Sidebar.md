@@ -1,0 +1,2 @@
+- [Folder Structure](https://github.com/hokiespurs/potree-sfm/wiki/folderstructure)
+- [Data processing Steps](https://github.com/hokiespurs/potree-sfm/wiki/processData)
